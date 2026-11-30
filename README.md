@@ -8,7 +8,7 @@
 
 🎓 Currently pursuing a **Bachelor of Data Science (Artificial Intelligence) with Honours** at Universiti Malaysia Perlis (UniMAP).
 
-💻 Diploma in **Computer Engineering graduate**.
+💻 Diploma in **Computer Engineering Graduate**.
 
 🤖 Interested in **Artificial Intelligence, Data Science, Computer Vision, and Automation**.
 
