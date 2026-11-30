@@ -7,8 +7,11 @@
 # Hi there 👋 I'm NEOH WEI JIAN 🧑‍🎓
 
 🎓 Currently pursuing a **Bachelor of Data Science (Artificial Intelligence) with Honours** at Universiti Malaysia Perlis (UniMAP).
+
 💻 Diploma in **Computer Engineering** graduate.
+
 🤖 Interested in **Artificial Intelligence, Data Science, Computer Vision, and Automation**.
+
 💼 Open to opportunities to apply my technical skills, gain practical experience, and grow professionally.
 
 📍 Based in Malaysia 🇲🇾
