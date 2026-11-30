@@ -10,7 +10,7 @@
 
 💻 Diploma in **Computer Engineering Graduate**.
 
-🤖 Interested in **Artificial Intelligence, Data Science, Computer Vision, and Automation**.
+🤖 Interested in **Artificial Intelligence, Data Science, Computer Vision and Automation**.
 
 💼 Open to opportunities to apply my technical skills, gain practical experience and grow professionally.
 
