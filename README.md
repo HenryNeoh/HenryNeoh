@@ -1,6 +1,13 @@
+<!--
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://i.ibb.co/h1sSL4pp/Chat-GPT-Image-Aug-9-2025-08-57-48-PM.png">
   <source media="(prefers-color-scheme: light)" srcset="https://i.ibb.co/h1sSL4pp/Chat-GPT-Image-Aug-9-2025-08-57-48-PM.png">
+  <img alt="Shows an illustrated sun in light mode and a moon with stars in dark mode." src="https://i.ibb.co/h1sSL4pp/Chat-GPT-Image-Aug-9-2025-08-57-48-PM.png">
+</picture>
+-->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://i.ibb.co/RpHwbX0y/3596cf5b-39b4-4b1a-bad0-488562b2b81a.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://i.ibb.co/RpHwbX0y/3596cf5b-39b4-4b1a-bad0-488562b2b81a.png">
   <img alt="Shows an illustrated sun in light mode and a moon with stars in dark mode." src="https://i.ibb.co/h1sSL4pp/Chat-GPT-Image-Aug-9-2025-08-57-48-PM.png">
 </picture>
 
