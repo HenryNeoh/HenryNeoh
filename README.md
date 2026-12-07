@@ -44,7 +44,7 @@
 - Email: [henryneoh22@gmail.com](mailto:henryneoh22@gmail.com)
 - Email (Alternative): [henryhq22@gmail.com](mailto:henryhq22@gmail.com)
 - LinkedIn: [www.linkedin.com/in/neoh-wei-jian](https://www.linkedin.com/in/neoh-wei-jian)
-- Website: [https://portfolio1.edgeone.app](https://portfolio1.edgeone.app)
+- Website: [https://portfolio1.cc.cd](https://portfolio1.cc.cd)
 - Phone: 017-3014638
 
 ---
